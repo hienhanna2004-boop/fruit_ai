@@ -1,0 +1,14 @@
+train: H:/xulyanh/dataset/train/images
+val: H:/xulyanh/dataset/valid/images
+test: H:/xulyanh/dataset/test/images
+
+nc: 12
+names: ['Apple', 'Banana', 'Cherry', 'Cucumber', 'Grapes', 'Kiwi',
+        'Lemon', 'Mango', 'Orange', 'Pinapple', 'Tomato', 'Watermelon']
+
+roboflow:
+  workspace: wisd-y9cfl
+  project: project-computer-vision-fruit
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/wisd-y9cfl/project-computer-vision-fruit/dataset/3
